@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.5
+
+- **New name and id**: the extension is now called iOS Workbench and published as `kxapp.kxapp-lite`; `kxapp.kxapp`,
+  its id until 0.1.4, is now the KXApp extension. Settings, commands and the debug
+  type use the `iosworkbench.` prefix; settings saved under the previous prefix are copied over the first time a
+  workspace is opened, and the debug configurations the extension generated in `launch.json` move to the new type.
+
 ## 0.1.4
 
 - **Run and debug without Xcode**: with KXBuild installed (Windows, Linux, or a Mac without Xcode), Build & Run,

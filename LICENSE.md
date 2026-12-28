@@ -1,8 +1,8 @@
-# kxapp License
+# iOS Workbench License
 
 Copyright (c) 2026 KXApp (kxapp.com). All rights reserved.
 
-kxapp ("the Software") is free to download and use, for personal and commercial software development,
+iOS Workbench ("the Software") is free to download and use, for personal and commercial software development,
 under these terms:
 
 1. **Use.** You may install and use the Software on any number of computers you own or control.

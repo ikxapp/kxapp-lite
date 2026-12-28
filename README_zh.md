@@ -1,17 +1,17 @@
-# KXApp（快蝎）— 在 VS Code 里开发 iOS 应用
+# iOS Workbench — 在 VS Code 里构建、运行、调试 Xcode 工程
 
 **在 VS Code 里构建、运行、调试 Xcode 工程，底层就是你已经装好的 Xcode。**
 
-[![Marketplace](https://img.shields.io/visual-studio-marketplace/v/kxapp.kxapp?label=VS%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=kxapp.kxapp)
-[![Installs](https://img.shields.io/visual-studio-marketplace/i/kxapp.kxapp)](https://marketplace.visualstudio.com/items?itemName=kxapp.kxapp)
-[![Open VSX](https://img.shields.io/open-vsx/v/kxapp/kxapp?label=Open%20VSX)](https://open-vsx.org/extension/kxapp/kxapp)
+[![Marketplace](https://img.shields.io/visual-studio-marketplace/v/kxapp.kxapp-lite?label=VS%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=kxapp.kxapp-lite)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/kxapp.kxapp-lite)](https://marketplace.visualstudio.com/items?itemName=kxapp.kxapp-lite)
+[![Open VSX](https://img.shields.io/open-vsx/v/kxapp/kxapp-lite?label=Open%20VSX)](https://open-vsx.org/extension/kxapp/kxapp-lite)
 
 打开包含 `.xcodeproj` 或 `.xcworkspace` 的文件夹，选好 Scheme 和模拟器，按 `Cmd+R`。
-kxapp 用 `xcodebuild` 构建、安装并启动 App，再挂上 Xcode 自带的调试器——不用开 Xcode 窗口，也不用另装工具。
+iOS Workbench 用 `xcodebuild` 构建、安装并启动 App，再挂上 Xcode 自带的调试器——不用开 Xcode 窗口，也不用另装工具。
 
 ![Cmd+R 构建、运行并命中断点](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/hero.gif)
 
-## 为什么用 kxapp
+## 为什么用 iOS Workbench
 
 - **Xcode 文件的可视化编辑器**：Info.plist、entitlements、隐私清单、资源目录、String Catalog、Icon Composer 图标、
   Build Settings，在 VS Code 里按 Xcode 的样子编辑，按 Xcode 的格式保存。
@@ -19,17 +19,17 @@ kxapp 用 `xcodebuild` 构建、安装并启动 App，再挂上 Xcode 自带的�
   不需要 xcode-build-server、CodeLLDB、Homebrew。
 - **和 Xcode 并行使用**：同一份 DerivedData、同一份索引、同一份工程文件。需要 Interface Builder 或 Instruments
   时切到 Xcode，随时再回来。
-- **兼容跨平台编译系统 KXBuild**：装有 KXBuild 的电脑上同样能在真机上构建、运行、调试和跑测试。
+- **兼容跨平台编译系统 KXApp**：装有 KXApp 的电脑上同样能在真机上构建、运行、调试和跑测试。
 - **Xcode 的快捷键**：`Cmd+R` 运行、`Cmd+B` 构建、`Cmd+.` 停止。
 - **免费、跨平台、隐私**：无需账号，插件本身无遥测、不联网；Windows、Linux、macOS 都能用。
 
-VS Code 以及 Cursor、Windsurf 等基于 VS Code 的编辑器都能用（后者从 [Open VSX](https://open-vsx.org/extension/kxapp/kxapp) 安装）。
+VS Code 以及 Cursor、Windsurf 等基于 VS Code 的编辑器都能用（后者从 [Open VSX](https://open-vsx.org/extension/kxapp/kxapp-lite) 安装）。
 
 ## 快速开始
 
 1. 安装 **Xcode 16 或更高版本** 并选中：`sudo xcode-select -s /Applications/Xcode.app`
 2. 打开包含 `.xcodeproj` 或 `.xcworkspace` 的文件夹（CocoaPods 生成的 workspace 也可以）。
-3. 在状态栏或 kxapp 侧边栏选 Scheme、配置和运行目标，按 `Cmd+R`。
+3. 在状态栏或 iOS Workbench 侧边栏选 Scheme、配置和运行目标，按 `Cmd+R`。
 
 ## 功能
 
@@ -42,7 +42,7 @@ VS Code 以及 Cursor、Windsurf 等基于 VS Code 的编辑器都能用（后�
 
 ### 代码智能
 
-Swift、Objective-C、C、C++ 的补全、跳转定义、查找引用和诊断，由 SourceKit-LSP 提供，kxapp 内置构建服务器供给编译参数，
+Swift、Objective-C、C、C++ 的补全、跳转定义、查找引用和诊断，由 SourceKit-LSP 提供，iOS Workbench 内置构建服务器供给编译参数，
 索引与 Xcode 共用。
 
 ![Swift 补全与跳转定义](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/completion.gif)
@@ -84,9 +84,9 @@ XML 或二进制保存格式。`.strings` 文件和描述文件（`.mobileprovis
 ## 环境要求
 
 - macOS：已安装 **Xcode 16 或更高版本**，并用 `xcode-select` 选中；构建、运行、调试、代码智能全部可用
-- Windows、Linux（或未装 Xcode 的 macOS）：安装 KXBuild，可在真机上构建、运行、调试和跑测试
+- Windows、Linux（或未装 Xcode 的 macOS）：安装 KXApp，可在真机上构建、运行、调试和跑测试
 - 编辑 `project.pbxproj`（Build Settings、加资源、加语言）需要 Ruby 的 `xcodeproj` gem：
-  `gem install --user-install xcodeproj`（装过 CocoaPods 或 KXBuild 的已经有了）
+  `gem install --user-install xcodeproj`（装过 CocoaPods 或 KXApp 的已经有了）
 
 ## 快捷键
 
@@ -100,12 +100,12 @@ XML 或二进制保存格式。`.strings` 文件和描述文件（`.mobileprovis
 
 | 设置 | 默认值 | |
 | --- | --- | --- |
-| `kxapp.defaultConfiguration` | `Debug` | 未选择时使用的构建配置 |
-| `kxapp.build.allowProvisioningUpdates` | `true` | 给 `xcodebuild` 传 `-allowProvisioningUpdates` |
-| `kxapp.build.extraArgs` | `[]` | 附加的 `xcodebuild` 参数 |
-| `kxapp.debug.killAppOnStop` | `true` | 停止调试时结束 App |
-| `kxapp.plist.defaultSaveFormat` | `preserve` | plist 保存为 XML、二进制或保持原格式 |
-| `kxapp.rubyPath` | | 装有 `xcodeproj` gem 的 Ruby；留空使用 PATH 上的 `ruby` |
+| `iosworkbench.defaultConfiguration` | `Debug` | 未选择时使用的构建配置 |
+| `iosworkbench.build.allowProvisioningUpdates` | `true` | 给 `xcodebuild` 传 `-allowProvisioningUpdates` |
+| `iosworkbench.build.extraArgs` | `[]` | 附加的 `xcodebuild` 参数 |
+| `iosworkbench.debug.killAppOnStop` | `true` | 停止调试时结束 App |
+| `iosworkbench.plist.defaultSaveFormat` | `preserve` | plist 保存为 XML、二进制或保持原格式 |
+| `iosworkbench.rubyPath` | | 装有 `xcodeproj` gem 的 Ruby；留空使用 PATH 上的 `ruby` |
 
 ## 常见问题
 
@@ -113,23 +113,23 @@ XML 或二进制保存格式。`.strings` 文件和描述文件（`.mobileprovis
 不需要，装着就行。同一个工程也可以同时在 Xcode 里打开。
 
 **工程目录里的 `buildServer.json` 是什么？**
-第一次启动代码智能时 kxapp 写入它，让 SourceKit-LSP 找到内置构建服务器，可以加进 `.gitignore`。
+第一次启动代码智能时 iOS Workbench 写入它，让 SourceKit-LSP 找到内置构建服务器，可以加进 `.gitignore`。
 已属于其他构建服务器（如 xcode-build-server）的 `buildServer.json` 不会被覆盖。
 
 **还需要 SweetPad、xcode-build-server 或 CodeLLDB 吗？**
-不需要。kxapp 有自己的构建服务器，调试用 Xcode 的 `lldb-dap`。同一工作区里建议停用其他 iOS 构建插件，
+不需要。iOS Workbench 有自己的构建服务器，调试用 Xcode 的 `lldb-dap`。同一工作区里建议停用其他 iOS 构建插件，
 避免快捷键和构建服务器重复。
 
 **收费吗？收集数据吗？**
-免费。kxapp 不发送遥测、不发起网络请求，构建由 Xcode 或 KXBuild 完成。
+免费。iOS Workbench 不发送遥测、不发起网络请求，构建由 Xcode 或 KXApp 完成。
 
 ## 反馈
 
-在 [GitHub Issues](https://github.com/ikxapp/kxapp/issues) 提交问题和建议。请附上操作系统、Xcode 或 KXBuild、kxapp 的版本，
-以及“输出”面板中 **kxapp** 和 **kxapp Build** 频道的内容。
+在 [GitHub Issues](https://github.com/ikxapp/kxapp/issues) 提交问题和建议。请附上操作系统、Xcode 或 KXApp、iOS Workbench 的版本，
+以及“输出”面板中 **iOS Workbench** 和 **iOS Workbench Build** 频道的内容。
 
 [English](https://github.com/ikxapp/kxapp#readme)
 
 ---
 
-Xcode、iPhone、iPad 和 Swift 是 Apple Inc. 的商标。kxapp 与 Apple 无关联，也未获其认可。
+Xcode、iPhone、iPad 和 Swift 是 Apple Inc. 的商标。iOS Workbench 与 Apple 无关联，也未获其认可。
