@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.1.8
+
+- The images on the extension page and the links for reporting issues work again: the GitHub repository is now
+  `ikxapp/kxapp-lite`.
+
+## 0.1.7
+
+- The package no longer contains a notes file that was not part of the extension.
+
+## 0.1.6
+
+- **Debugging**: the debugger no longer stops the app at every report of the Swift runtime, for example a function
+  isolated to an actor that is called from another one. An app that causes such reports all the time stayed on its
+  launch screen under the debugger.
+
 ## 0.1.5
 
 - **New name and id**: the extension is now called iOS Workbench and published as `kxapp.kxapp-lite`; `kxapp.kxapp`,
