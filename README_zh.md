@@ -9,7 +9,7 @@
 打开包含 `.xcodeproj` 或 `.xcworkspace` 的文件夹，选好 Scheme 和模拟器，按 `Cmd+R`。
 iOS Workbench 用 `xcodebuild` 构建、安装并启动 App，再挂上 Xcode 自带的调试器——不用开 Xcode 窗口，也不用另装工具。
 
-![Cmd+R 构建、运行并命中断点](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/hero.gif)
+![Cmd+R 构建、运行并命中断点](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/hero.gif)
 
 ## 为什么用 iOS Workbench
 
@@ -38,48 +38,48 @@ VS Code 以及 Cursor、Windsurf 等基于 VS Code 的编辑器都能用（后�
 为任意模拟器或连接的 iPhone/iPad 构建，一步完成安装、启动、附加调试器。断点、条件断点、日志断点、单步、变量、
 `po` 和 Xcode 里一样用。也可以不调试直接运行，或附加到已经在运行的 App。编译错误和警告进“问题”面板。
 
-![状态栏与侧边栏中的 Scheme、配置和运行目标](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/build-targets.png)
+![状态栏与侧边栏中的 Scheme、配置和运行目标](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/build-targets.png)
 
 ### 代码智能
 
 Swift、Objective-C、C、C++ 的补全、跳转定义、查找引用和诊断，由 SourceKit-LSP 提供，iOS Workbench 内置构建服务器供给编译参数，
 索引与 Xcode 共用。
 
-![Swift 补全与跳转定义](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/completion.gif)
+![Swift 补全与跳转定义](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/completion.gif)
 
 ### 属性列表编辑器
 
 Info.plist、`.entitlements`、`.xcprivacy` 等 plist 以 Xcode 式的树形表格编辑：类型化的值、增删行、复制键路径、
 XML 或二进制保存格式。`.strings` 文件和描述文件（`.mobileprovision`）有各自的查看器。
 
-![属性列表编辑器中的 Info.plist](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/plist.png)
+![属性列表编辑器中的 Info.plist](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/plist.png)
 
 ### 资源目录编辑器
 
 浏览和编辑 `.xcassets`：App Icon、图片集、颜色集、数据集、符号图片。用一张 1024×1024 的图填满所有 App Icon 尺寸，
 添加平台，用 Xcode 的 `actool` 做编译检查。Icon Composer 的 `.icon` 文档用 Xcode 自己的渲染器预览。
 
-![用一张图填满 App Icon](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/xcassets.gif)
+![用一张图填满 App Icon](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/xcassets.gif)
 
 ### 多语言
 
 并排编辑 String Catalog（`.xcstrings`）和 `.lproj` 下的 `.strings` / `.stringsdict`，按复数或设备区分译文；
 添加语言时会自动登记到工程。
 
-![多语言的 String Catalog](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/xcstrings.png)
+![多语言的 String Catalog](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/xcstrings.png)
 
 ### 工程设置
 
 `project.pbxproj` 的 General 与 Build Settings 页面，显示每一层（Target、Project、xcconfig、默认值）的解析结果，
 和 Xcode 的 Levels 视图一样。修改时尽量少动工程文件，并保持其有效。
 
-![带 Levels 的 Build Settings](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/build-settings.png)
+![带 Levels 的 Build Settings](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/build-settings.png)
 
 ### 设备、模拟器与测试
 
 在侧边栏启动、关闭模拟器，查看已连接设备。在测试资源管理器里运行 XCTest 和 Swift Testing，失败会标在出错的那一行。
 
-![测试资源管理器中的测试](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/tests.png)
+![测试资源管理器中的测试](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/tests.png)
 
 ## 环境要求
 
@@ -125,10 +125,10 @@ XML 或二进制保存格式。`.strings` 文件和描述文件（`.mobileprovis
 
 ## 反馈
 
-在 [GitHub Issues](https://github.com/ikxapp/kxapp/issues) 提交问题和建议。请附上操作系统、Xcode 或 KXApp、iOS Workbench 的版本，
+在 [GitHub Issues](https://github.com/ikxapp/kxapp-lite/issues) 提交问题和建议。请附上操作系统、Xcode 或 KXApp、iOS Workbench 的版本，
 以及“输出”面板中 **iOS Workbench** 和 **iOS Workbench Build** 频道的内容。
 
-[English](https://github.com/ikxapp/kxapp#readme)
+[English](https://github.com/ikxapp/kxapp-lite#readme)
 
 ---
 

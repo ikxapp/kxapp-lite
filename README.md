@@ -10,7 +10,7 @@ Open the folder with your `.xcodeproj` or `.xcworkspace`, pick a scheme and a si
 iOS Workbench builds with `xcodebuild`, installs and launches the app, and attaches Xcode's own debugger — no
 Xcode window, no extra tools to install.
 
-![Build, run and hit a breakpoint with Cmd+R](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/hero.gif)
+![Build, run and hit a breakpoint with Cmd+R](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/hero.gif)
 
 ## Why iOS Workbench
 
@@ -45,14 +45,14 @@ Build for any simulator or a connected iPhone/iPad, install, launch and attach t
 Breakpoints, conditional and log breakpoints, stepping, variables and `po` work as in Xcode. Run without
 debugging, or attach to an app that is already running. Build errors and warnings land in the Problems panel.
 
-![Scheme, configuration and destination in the status bar and side bar](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/build-targets.png)
+![Scheme, configuration and destination in the status bar and side bar](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/build-targets.png)
 
 ### Code intelligence
 
 Completion, go to definition, find references and diagnostics for Swift, Objective-C, C and C++ through
 SourceKit-LSP, fed by iOS Workbench's built-in build server and sharing Xcode's index.
 
-![Swift completion and go to definition](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/completion.gif)
+![Swift completion and go to definition](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/completion.gif)
 
 ### Property list editor
 
@@ -60,7 +60,7 @@ Info.plist, `.entitlements`, `.xcprivacy` and other plists in an Xcode-style tre
 rows, copy key paths, XML or binary save format. `.strings` files and provisioning profiles
 (`.mobileprovision`) open in their own viewers.
 
-![Info.plist in the property list editor](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/plist.png)
+![Info.plist in the property list editor](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/plist.png)
 
 ### Asset catalog editor
 
@@ -68,28 +68,28 @@ Browse and edit `.xcassets`: app icons, image sets, color sets, data sets and sy
 size from one 1024×1024 image, add platforms, and check the catalog with Xcode's `actool`. Icon Composer
 `.icon` documents preview with Xcode's own renderer.
 
-![Filling an app icon from a single image](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/xcassets.gif)
+![Filling an app icon from a single image](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/xcassets.gif)
 
 ### Localization
 
 Edit String Catalogs (`.xcstrings`) and `.lproj` `.strings` / `.stringsdict` side by side, vary by plural or
 device, and add a language — it is registered in the project for you.
 
-![A String Catalog with several languages](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/xcstrings.png)
+![A String Catalog with several languages](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/xcstrings.png)
 
 ### Project settings
 
 The General and Build Settings pages of `project.pbxproj`, with the resolved value at every level (target,
 project, xcconfig, defaults) — like Xcode's Levels view. Edits keep the project file minimal and valid.
 
-![Build Settings with levels](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/build-settings.png)
+![Build Settings with levels](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/build-settings.png)
 
 ### Devices, simulators and tests
 
 Boot and shut down simulators and see connected devices in the side bar. Run XCTest and Swift Testing tests
 from the Test Explorer, with failures shown at the line that failed.
 
-![Tests in the Test Explorer](https://raw.githubusercontent.com/ikxapp/kxapp/main/images/tests.png)
+![Tests in the Test Explorer](https://raw.githubusercontent.com/ikxapp/kxapp-lite/main/images/tests.png)
 
 ## Requirements
 
@@ -136,10 +136,10 @@ It is free. iOS Workbench sends no telemetry and makes no network requests; buil
 
 ## Feedback
 
-Report bugs and ask for features on [GitHub Issues](https://github.com/ikxapp/kxapp/issues). Please include
+Report bugs and ask for features on [GitHub Issues](https://github.com/ikxapp/kxapp-lite/issues). Please include
 your OS, Xcode or KXApp, and iOS Workbench versions and the output of the **iOS Workbench** and **iOS Workbench Build** channels in the Output panel.
 
-[中文说明](https://github.com/ikxapp/kxapp/blob/main/README_zh.md)
+[中文说明](https://github.com/ikxapp/kxapp-lite/blob/main/README_zh.md)
 
 ---
 
