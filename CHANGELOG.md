@@ -24,7 +24,7 @@
 
 ## 0.1.4
 
-- **Run and debug without Xcode**: with KXBuild installed (Windows, Linux, or a Mac without Xcode), Build & Run,
+- **Run and debug without Xcode**: with KXApp installed (Windows, Linux, or a Mac without Xcode), Build & Run,
   Run Without Debugging and Attach to Running App work on a connected iPhone or iPad: breakpoints, stepping,
   variables and the app's output in the console. The first debug run for an iOS version copies the system
   libraries from the device, which takes a few minutes.
@@ -32,7 +32,7 @@
 ## 0.1.3
 
 - **Without Xcode**: on Windows, Linux, or a Mac without Xcode, projects build, clean and run tests on a
-  connected iPhone or iPad when KXBuild is installed; the device list and the project editor work too. Run,
+  connected iPhone or iPad when KXApp is installed; the device list and the project editor work too. Run,
   debug, simulators and code completion still need Xcode on macOS.
 
 ## 0.1.2
